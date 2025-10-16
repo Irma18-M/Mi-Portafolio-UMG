@@ -1,13 +1,87 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.App {
+  text-align: center;
+  padding: 20px;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.projects {
+  margin-top: 20px;
+}
+
+.task {
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.task:hover {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+}
+
+.task h3 {
+  color: #333;
+}
+
+.task a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.task a:hover {
+  text-decoration: underline;
+
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.research-details {
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.research-details h4 {
+  color: #333;
+}
+
+.research-details ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.research-details li {
+  margin: 10px 0;
+}
+
+.research-details code {
+  background-color: #f0f0f0;
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+  margin-right: 15px;
 }
