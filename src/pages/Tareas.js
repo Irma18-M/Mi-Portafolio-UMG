@@ -1,6 +1,6 @@
 import React from "react";
 import "../App.css";
-import { FaBook, FaCode, FaBug, FaDatabase, FaArrowLeft } from "react-icons/fa";
+import { FaBook, FaCode, FaBug, FaDatabase, FaFilePdf, FaArrowLeft } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
 
 function Tareas() {
@@ -8,6 +8,7 @@ function Tareas() {
 
   return (
     <div className="App">
+      {/* Botón de regreso */}
       <button className="back-button" onClick={() => navigate("/")}>
         <FaArrowLeft /> Volver al Inicio
       </button>
@@ -39,6 +40,12 @@ function Tareas() {
           <div className="card" onClick={() => navigate("/tareas/apis")}>
             <FaDatabase className="card-icon" />
             <h3>APIs</h3>
+          </div>
+
+          {/* --- Nueva Card: Glosario --- */}
+          <div className="card" onClick={() => navigate("/tareas/glosario")}>
+           <FaFilePdf className="card-icon" />
+           <h3>Glosario de Siglas</h3>
           </div>
         </div>
       </div>
